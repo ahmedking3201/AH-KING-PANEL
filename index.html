@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AH KING VPN</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d1117;color:#fff;font-family:Arial,sans-serif}
+header{background:#161b22;padding:25px 18px;border-bottom:1px solid #30363d}
+header h1{margin:0;color:#35d07f;font-size:25px}
+header p{color:#aaa;margin-bottom:0}
+.container{padding:18px;max-width:650px;margin:auto}
+.card{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:18px;margin-bottom:16px}
+h2{font-size:18px;margin-top:0}
+button{width:100%;padding:14px;border:0;border-radius:9px;background:#238636;color:white;font-size:16px;margin-top:10px}
+input,textarea{width:100%;padding:13px;margin:8px 0;background:#0d1117;color:white;border:1px solid #444;border-radius:8px}
+.small{color:#999;font-size:13px}
+.status{color:#35d07f}
+</style>
+</head>
+<body>
+<header>
+<h1>👑 AH KING VPN</h1>
+<p>لوحة التحكم الرئيسية</p>
+</header>
+<div class="container">
+
+<div class="card">
+<h2>📊 حالة اللوحة</h2>
+<p class="status">● اللوحة جاهزة</p>
+<p class="small">مرحباً بك في لوحة إدارة AH KING VPN</p>
+</div>
+
+<div class="card">
+<h2>🌐 إدارة السيرفرات</h2>
+<input id="serverName" placeholder="اسم السيرفر">
+<textarea id="serverCode" placeholder="كود VLESS أو WireGuard"></textarea>
+<button onclick="addServer()">إضافة سيرفر</button>
+<div id="servers"></div>
+</div>
+
+<div class="card">
+<h2>📦 إدارة التحديثات</h2>
+<input id="version" placeholder="رقم الإصدار مثال 1.0.1">
+<input id="apk" placeholder="رابط ملف APK">
+<textarea id="notes" placeholder="تفاصيل التحديث"></textarea>
+<button onclick="saveUpdate()">حفظ معلومات التحديث</button>
+<p id="updateResult" class="small

@@ -1,0 +1,18 @@
+{
+  "rules": {
+    "servers": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === '7dgiEsorzDOLWYHsh806y7jAUXA3'"
+    },
+    "app": {
+      "latest": {
+        ".read": true,
+        ".write": "auth != null && auth.uid === '7dgiEsorzDOLWYHsh806y7jAUXA3'"
+      },
+      "settings": {
+        ".read": true,
+        ".write": "auth != null && auth.uid === '7dgiEsorzDOLWYHsh806y7jAUXA3'"
+      }
+    }
+  }
+}
